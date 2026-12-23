@@ -3,8 +3,10 @@
 import csv
 import io
 import random
+import tempfile
 import unittest
 from decimal import Decimal as D
+from pathlib import Path
 from types import SimpleNamespace
 
 from fastapi.testclient import TestClient
@@ -13,6 +15,7 @@ from invoice_agent import app as web
 from invoice_agent.models import Invoice, Line, PurchaseOrder
 from invoice_agent.pipeline import process, to_csv
 from invoice_agent.reader import UnreadableDocument, open_pages, read_document
+from scripts.evaluate import build_cases, load_cases, save_cases
 from scripts.samples import UNSEEN, render
 
 # Helpers
@@ -67,6 +70,14 @@ class Pipeline(unittest.TestCase):
         invoice = Invoice("A1", "=HYPERLINK(1)", None, LINES, D(0), D(10))
         text = to_csv(process([("i.pdf", b"")], lambda pdf: invoice))
         self.assertEqual(list(csv.DictReader(io.StringIO(text)))[0]["Supplier"], "'=HYPERLINK(1)")
+
+
+class SavedTestSet(unittest.TestCase):
+    def test_loads_exactly_what_was_saved(self):
+        cases = build_cases(6, 20, UNSEEN)
+        with tempfile.TemporaryDirectory() as folder:
+            save_cases(cases, Path(folder))
+            self.assertEqual(load_cases(Path(folder)), cases)
 
 
 class Web(unittest.TestCase):

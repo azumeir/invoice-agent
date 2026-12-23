@@ -1,0 +1,2301 @@
+[
+  {
+    "file": "order-001.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00001",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "15",
+          "unit_price": "143.06"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "23",
+          "unit_price": "749.72"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "49",
+          "unit_price": "121.2"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "3",
+          "unit_price": "266.97"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "23",
+          "unit_price": "305.39"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-002.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00002",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "13",
+          "unit_price": "689.96"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "7",
+          "unit_price": "796.01"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "2",
+          "unit_price": "192.8"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-003.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00003",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Relay 12V",
+          "quantity": "43",
+          "unit_price": "889.23"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "55",
+          "unit_price": "800.51"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "40",
+          "unit_price": "81.03"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "55",
+          "unit_price": "623.43"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "55",
+          "unit_price": "454.74"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-004.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00004",
+      "supplier": "Tan & Sons Trading",
+      "lines": [
+        {
+          "item": "A4 paper, box",
+          "quantity": "3",
+          "unit_price": "49.63"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "3",
+          "unit_price": "39.93"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "3",
+          "unit_price": "230.13"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "43",
+          "unit_price": "517.8"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-005.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00005",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "43",
+          "unit_price": "107.03"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "41",
+          "unit_price": "664.12"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "50",
+          "unit_price": "628.9"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "9",
+          "unit_price": "444.93"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-006.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00006",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "38",
+          "unit_price": "717.27"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-007.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00007",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Cable 15mm",
+          "quantity": "37",
+          "unit_price": "761.33"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "41",
+          "unit_price": "242.13"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "44",
+          "unit_price": "308.04"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "24",
+          "unit_price": "31.66"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-008.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00008",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "24",
+          "unit_price": "446.56"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-009.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00009",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "Cable 15mm",
+          "quantity": "45",
+          "unit_price": "485.37"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "59",
+          "unit_price": "186.56"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "58",
+          "unit_price": "418.54"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "31",
+          "unit_price": "122.13"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "26",
+          "unit_price": "342.92"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-010.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00010",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "39",
+          "unit_price": "21"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "37",
+          "unit_price": "632.35"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-011.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00011",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "38",
+          "unit_price": "545.03"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "49",
+          "unit_price": "313.81"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-012.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00012",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "4",
+          "unit_price": "834.02"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-013.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00013",
+      "supplier": "Tan & Sons Trading",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "40",
+          "unit_price": "58.35"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "23",
+          "unit_price": "669.5"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "59",
+          "unit_price": "414.24"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "23",
+          "unit_price": "242.77"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-014.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00014",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "25",
+          "unit_price": "624.15"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "49",
+          "unit_price": "109.43"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "37",
+          "unit_price": "161.61"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-015.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00015",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "50",
+          "unit_price": "444.91"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-016.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00016",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "51",
+          "unit_price": "340.71"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "59",
+          "unit_price": "396.61"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-017.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00017",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "57",
+          "unit_price": "454.1"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "59",
+          "unit_price": "514.71"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "45",
+          "unit_price": "370.5"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "49",
+          "unit_price": "771.56"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "32",
+          "unit_price": "194.33"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-018.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00018",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "43",
+          "unit_price": "789.17"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "24",
+          "unit_price": "96.84"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "36",
+          "unit_price": "837.56"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "16",
+          "unit_price": "574.38"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "38",
+          "unit_price": "221.6"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-019.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00019",
+      "supplier": "Tan & Sons Trading",
+      "lines": [
+        {
+          "item": "Air filter AF-220",
+          "quantity": "36",
+          "unit_price": "127.75"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "29",
+          "unit_price": "2.21"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "25",
+          "unit_price": "504.11"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "4",
+          "unit_price": "390.8"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "43",
+          "unit_price": "577.07"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-020.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00020",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "50",
+          "unit_price": "227.13"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "37",
+          "unit_price": "344.65"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "5",
+          "unit_price": "149.49"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-021.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00021",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "56",
+          "unit_price": "872.17"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "52",
+          "unit_price": "237.97"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-022.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00022",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "47",
+          "unit_price": "277.78"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "60",
+          "unit_price": "421.34"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "40",
+          "unit_price": "309.73"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-023.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00023",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "41",
+          "unit_price": "694.27"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "46",
+          "unit_price": "519.18"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-024.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00024",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "21",
+          "unit_price": "175.78"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "49",
+          "unit_price": "897.91"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "48",
+          "unit_price": "542.83"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "9",
+          "unit_price": "851.53"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "48",
+          "unit_price": "797.5"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-025.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00025",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "45",
+          "unit_price": "846.52"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "54",
+          "unit_price": "207.81"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "49",
+          "unit_price": "34.57"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "49",
+          "unit_price": "860.54"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "34",
+          "unit_price": "671.26"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-026.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00026",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "50",
+          "unit_price": "415.66"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-027.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00027",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "A4 paper, box",
+          "quantity": "33",
+          "unit_price": "186.05"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "27",
+          "unit_price": "252.76"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-028.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00028",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "Air filter AF-200",
+          "quantity": "36",
+          "unit_price": "844.09"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "39",
+          "unit_price": "311.86"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-029.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00029",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "25",
+          "unit_price": "370.97"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "18",
+          "unit_price": "129.49"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "47",
+          "unit_price": "598.44"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "21",
+          "unit_price": "308.27"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-030.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00030",
+      "supplier": "Merlion Tools",
+      "lines": [
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "19",
+          "unit_price": "679.25"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "49",
+          "unit_price": "776.2"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "19",
+          "unit_price": "71.16"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "50",
+          "unit_price": "441.34"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "36",
+          "unit_price": "424.82"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-031.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00031",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "28",
+          "unit_price": "423.54"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "60",
+          "unit_price": "584.84"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "12",
+          "unit_price": "74.95"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "60",
+          "unit_price": "208.35"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-032.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00032",
+      "supplier": "Jurong Parts Co.",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "39",
+          "unit_price": "412.99"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "23",
+          "unit_price": "545.93"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "15",
+          "unit_price": "846.72"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "7",
+          "unit_price": "533.06"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-033.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00033",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "Relay 12V",
+          "quantity": "53",
+          "unit_price": "366.19"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "41",
+          "unit_price": "164.33"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-034.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00034",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "A4 paper, box",
+          "quantity": "54",
+          "unit_price": "878.9"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "49",
+          "unit_price": "486.66"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "30",
+          "unit_price": "462.39"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "19",
+          "unit_price": "322.14"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-035.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00035",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "22",
+          "unit_price": "259.81"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "21",
+          "unit_price": "469.2"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "10",
+          "unit_price": "801.54"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "34",
+          "unit_price": "839.17"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "9",
+          "unit_price": "726.68"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-036.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00036",
+      "supplier": "Tan & Sons Trading",
+      "lines": [
+        {
+          "item": "Air filter AF-200",
+          "quantity": "59",
+          "unit_price": "568.4"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "29",
+          "unit_price": "54.36"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "26",
+          "unit_price": "620.92"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-037.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00037",
+      "supplier": "East-West Electric",
+      "lines": [
+        {
+          "item": "Cable 15mm",
+          "quantity": "3",
+          "unit_price": "547.09"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "17",
+          "unit_price": "345.98"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "13",
+          "unit_price": "108.45"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-038.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00038",
+      "supplier": "Tan & Sons Trading",
+      "lines": [
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "32",
+          "unit_price": "855.35"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "46",
+          "unit_price": "211.51"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "45",
+          "unit_price": "162.81"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "3",
+          "unit_price": "603.69"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "38",
+          "unit_price": "625.7"
+        }
+      ]
+    }
+  },
+  {
+    "file": "order-039.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "PO-2026-00039",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "44",
+          "unit_price": "471.74"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "19",
+          "unit_price": "589.72"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "13",
+          "unit_price": "749.48"
+        }
+      ]
+    }
+  },
+  {
+    "file": "invoice-001.pdf",
+    "scanned": false,
+    "mistake": "quantity",
+    "document": {
+      "number": "INV-00001",
+      "supplier": "East-West Electric",
+      "po_number": "PO 2026 00001",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "13",
+          "unit_price": "143.06"
+        },
+        {
+          "item": "SAFETY GLOVES (L)",
+          "quantity": "2",
+          "unit_price": "749.72"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "58",
+          "unit_price": "121.2"
+        },
+        {
+          "item": "Air filter AF 200",
+          "quantity": "3",
+          "unit_price": "266.97"
+        },
+        {
+          "item": "CABLE 15MM",
+          "quantity": "12",
+          "unit_price": "305.39"
+        }
+      ],
+      "tax": "1336.90",
+      "total": "16191.31"
+    }
+  },
+  {
+    "file": "invoice-002.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00002",
+      "supplier": "Merlion Tools",
+      "po_number": "po-2026-00002",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "8",
+          "unit_price": "689.96"
+        },
+        {
+          "item": "Relay 12V",
+          "quantity": "7",
+          "unit_price": "796.01"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "2",
+          "unit_price": "192.8"
+        }
+      ],
+      "tax": "1032.96",
+      "total": "12510.31"
+    }
+  },
+  {
+    "file": "invoice-003.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00003",
+      "supplier": "Jurong Parts Co",
+      "po_number": "PO 2026 00003",
+      "lines": [
+        {
+          "item": "RELAY 12V",
+          "quantity": "22",
+          "unit_price": "889.23"
+        },
+        {
+          "item": "SAFETY GLOVES (L)",
+          "quantity": "46",
+          "unit_price": "800.51"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "7",
+          "unit_price": "81.03"
+        },
+        {
+          "item": "SAFETY GLOVES (XL)",
+          "quantity": "46",
+          "unit_price": "623.43"
+        },
+        {
+          "item": "air filter af-220",
+          "quantity": "17",
+          "unit_price": "454.74"
+        }
+      ],
+      "tax": "8402.59",
+      "total": "101764.68"
+    }
+  },
+  {
+    "file": "invoice-004.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00004",
+      "supplier": "Tan & Sons Trading",
+      "po_number": "PO-2026-00004",
+      "lines": [
+        {
+          "item": "a4 paper, box",
+          "quantity": "1",
+          "unit_price": "49.63"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "1",
+          "unit_price": "39.93"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "3",
+          "unit_price": "230.13"
+        },
+        {
+          "item": "HEX BOLT M10 X 40",
+          "quantity": "40",
+          "unit_price": "517.8"
+        }
+      ],
+      "tax": "1934.28",
+      "total": "23426.23"
+    }
+  },
+  {
+    "file": "invoice-005.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00005",
+      "supplier": "Jurong Parts Co.",
+      "po_number": "PO-2026-00005",
+      "lines": [
+        {
+          "item": "SAFETY GLOVES (XL)",
+          "quantity": "27",
+          "unit_price": "107.03"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "19",
+          "unit_price": "664.12"
+        },
+        {
+          "item": "RELAY 24V",
+          "quantity": "1",
+          "unit_price": "628.9"
+        },
+        {
+          "item": "Toner cartridge blue",
+          "quantity": "7",
+          "unit_price": "444.93"
+        }
+      ],
+      "tax": "1732.64",
+      "total": "20984.14"
+    }
+  },
+  {
+    "file": "invoice-006.pdf",
+    "scanned": true,
+    "mistake": "price",
+    "document": {
+      "number": "INV-00006",
+      "supplier": "JURONG PARTS CO.",
+      "po_number": "PO-2026-00006",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "22",
+          "unit_price": "896.60"
+        }
+      ],
+      "tax": "1775.27",
+      "total": "21500.47"
+    }
+  },
+  {
+    "file": "invoice-007.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00007",
+      "supplier": "Jurong Parts Co.",
+      "po_number": "PO-2026-00007",
+      "lines": [
+        {
+          "item": "CABLE 15MM",
+          "quantity": "6",
+          "unit_price": "761.33"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "4",
+          "unit_price": "242.13"
+        },
+        {
+          "item": "LED PANEL 60/60",
+          "quantity": "32",
+          "unit_price": "308.04"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "11",
+          "unit_price": "31.66"
+        }
+      ],
+      "tax": "1416.78",
+      "total": "17158.82"
+    }
+  },
+  {
+    "file": "invoice-008.pdf",
+    "scanned": true,
+    "mistake": "total",
+    "document": {
+      "number": "INV-00008",
+      "supplier": "East-West Electric",
+      "po_number": "PO-2026-00008",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "21",
+          "unit_price": "446.56"
+        }
+      ],
+      "tax": "844.00",
+      "total": "10267.30"
+    }
+  },
+  {
+    "file": "invoice-009.pdf",
+    "scanned": false,
+    "mistake": "wrong item",
+    "document": {
+      "number": "INV-00009",
+      "supplier": "EAST-WEST ELECTRIC",
+      "po_number": "PO-2026-00009",
+      "lines": [
+        {
+          "item": "Relay 12V",
+          "quantity": "13",
+          "unit_price": "485.37"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "3",
+          "unit_price": "186.56"
+        },
+        {
+          "item": "led panel 60/60",
+          "quantity": "57",
+          "unit_price": "418.54"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "12",
+          "unit_price": "122.13"
+        },
+        {
+          "item": "Air filter AF 220",
+          "quantity": "11",
+          "unit_price": "342.92"
+        }
+      ],
+      "tax": "3236.76",
+      "total": "39200.71"
+    }
+  },
+  {
+    "file": "invoice-010.pdf",
+    "scanned": true,
+    "mistake": "quantity",
+    "document": {
+      "number": "INV-00010",
+      "supplier": "East West Electric",
+      "po_number": "PO-2026-00010",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "43",
+          "unit_price": "21"
+        },
+        {
+          "item": "relay 12v",
+          "quantity": "10",
+          "unit_price": "632.35"
+        }
+      ],
+      "tax": "650.39",
+      "total": "7876.89"
+    }
+  },
+  {
+    "file": "invoice-011.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00011",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "PO-2026-00011",
+      "lines": [
+        {
+          "item": "hex bolt m10 x 40",
+          "quantity": "5",
+          "unit_price": "545.03"
+        },
+        {
+          "item": "SAFETY GLOVES (L)",
+          "quantity": "48",
+          "unit_price": "313.81"
+        }
+      ],
+      "tax": "1600.92",
+      "total": "19388.95"
+    }
+  },
+  {
+    "file": "invoice-012.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00012",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "po-2026-00012",
+      "lines": [
+        {
+          "item": "TONER CARTRIDGE, BLUE",
+          "quantity": "2",
+          "unit_price": "834.02"
+        }
+      ],
+      "tax": "150.12",
+      "total": "1818.16"
+    }
+  },
+  {
+    "file": "invoice-013.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00013",
+      "supplier": "TAN & SONS TRADING",
+      "po_number": "PO 2026 00013",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "35",
+          "unit_price": "58.35"
+        },
+        {
+          "item": "RELAY 12V",
+          "quantity": "22",
+          "unit_price": "669.5"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "54",
+          "unit_price": "414.24"
+        },
+        {
+          "item": "CABLE 1.5MM",
+          "quantity": "17",
+          "unit_price": "242.77"
+        }
+      ],
+      "tax": "3894.06",
+      "total": "47161.36"
+    }
+  },
+  {
+    "file": "invoice-014.pdf",
+    "scanned": true,
+    "mistake": "duplicate",
+    "document": {
+      "number": "INV-00013",
+      "supplier": "TAN & SONS TRADING",
+      "po_number": "PO 2026 00013",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "35",
+          "unit_price": "58.35"
+        },
+        {
+          "item": "RELAY 12V",
+          "quantity": "22",
+          "unit_price": "669.5"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "54",
+          "unit_price": "414.24"
+        },
+        {
+          "item": "CABLE 1.5MM",
+          "quantity": "17",
+          "unit_price": "242.77"
+        }
+      ],
+      "tax": "3894.06",
+      "total": "47161.36"
+    }
+  },
+  {
+    "file": "invoice-015.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00014",
+      "supplier": "Jurong Parts Co.",
+      "po_number": "PO-2026-00014",
+      "lines": [
+        {
+          "item": "hex bolt m8 x 40",
+          "quantity": "5",
+          "unit_price": "624.15"
+        },
+        {
+          "item": "CABLE 1.5MM",
+          "quantity": "18",
+          "unit_price": "109.43"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "3",
+          "unit_price": "161.61"
+        }
+      ],
+      "tax": "501.78",
+      "total": "6077.10"
+    }
+  },
+  {
+    "file": "invoice-016.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00015",
+      "supplier": "Merlion Tools",
+      "po_number": "PO-2026-00015",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "17",
+          "unit_price": "444.91"
+        }
+      ],
+      "tax": "680.71",
+      "total": "8244.18"
+    }
+  },
+  {
+    "file": "invoice-017.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00016",
+      "supplier": "Jurong Parts Co.",
+      "po_number": "PO-2026-00016",
+      "lines": [
+        {
+          "item": "SAFETY GLOVES (L)",
+          "quantity": "3",
+          "unit_price": "340.71"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "25",
+          "unit_price": "396.61"
+        }
+      ],
+      "tax": "984.36",
+      "total": "11921.74"
+    }
+  },
+  {
+    "file": "invoice-018.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00017",
+      "supplier": "MERLION TOOLS",
+      "po_number": "PO-2026-00017",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "31",
+          "unit_price": "454.1"
+        },
+        {
+          "item": "Air filter AF 200",
+          "quantity": "30",
+          "unit_price": "514.71"
+        },
+        {
+          "item": "air filter af-220",
+          "quantity": "29",
+          "unit_price": "370.5"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "18",
+          "unit_price": "771.56"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "27",
+          "unit_price": "194.33"
+        }
+      ],
+      "tax": "5345.81",
+      "total": "64743.70"
+    }
+  },
+  {
+    "file": "invoice-019.pdf",
+    "scanned": false,
+    "mistake": "total",
+    "document": {
+      "number": "INV-00018",
+      "supplier": "Merlion Tools",
+      "po_number": "PO-2026-00018",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "17",
+          "unit_price": "789.17"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "13",
+          "unit_price": "96.84"
+        },
+        {
+          "item": "air filter af-200",
+          "quantity": "27",
+          "unit_price": "837.56"
+        },
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "12",
+          "unit_price": "574.38"
+        },
+        {
+          "item": "TONER CARTRIDGE, BLACK",
+          "quantity": "3",
+          "unit_price": "221.6"
+        }
+      ],
+      "tax": "4036.17",
+      "total": "48889.84"
+    }
+  },
+  {
+    "file": "invoice-020.pdf",
+    "scanned": true,
+    "mistake": "quantity",
+    "document": {
+      "number": "INV-00019",
+      "supplier": "Tan & Sons Trading",
+      "po_number": "po-2026-00019",
+      "lines": [
+        {
+          "item": "air filter af-220",
+          "quantity": "12",
+          "unit_price": "127.75"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "28",
+          "unit_price": "2.21"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "25",
+          "unit_price": "504.11"
+        },
+        {
+          "item": "A4 paper, box",
+          "quantity": "1",
+          "unit_price": "390.8"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "52",
+          "unit_price": "577.07"
+        }
+      ],
+      "tax": "4013.65",
+      "total": "48609.72"
+    }
+  },
+  {
+    "file": "invoice-021.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00020",
+      "supplier": "East-West Electric",
+      "po_number": "PO-2026-00020",
+      "lines": [
+        {
+          "item": "led panel 60/60",
+          "quantity": "8",
+          "unit_price": "227.13"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "11",
+          "unit_price": "344.65"
+        },
+        {
+          "item": "Toner cartridge, blue",
+          "quantity": "5",
+          "unit_price": "149.49"
+        }
+      ],
+      "tax": "572.01",
+      "total": "6927.65"
+    }
+  },
+  {
+    "file": "invoice-022.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00021",
+      "supplier": "MERLION TOOLS",
+      "po_number": "PO-2026-00021",
+      "lines": [
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "54",
+          "unit_price": "872.17"
+        },
+        {
+          "item": "SAFETY GLOVES (L)",
+          "quantity": "47",
+          "unit_price": "237.97"
+        }
+      ],
+      "tax": "5245.36",
+      "total": "63527.13"
+    }
+  },
+  {
+    "file": "invoice-023.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00022",
+      "supplier": "Merlion Tools",
+      "po_number": "PO-2026-00022",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "39",
+          "unit_price": "277.78"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "38",
+          "unit_price": "421.34"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "22",
+          "unit_price": "309.73"
+        }
+      ],
+      "tax": "3029.26",
+      "total": "36687.66"
+    }
+  },
+  {
+    "file": "invoice-024.pdf",
+    "scanned": true,
+    "mistake": "wrong item",
+    "document": {
+      "number": "INV-00023",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "PO 2026 00023",
+      "lines": [
+        {
+          "item": "led panel 60/60",
+          "quantity": "5",
+          "unit_price": "694.27"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "27",
+          "unit_price": "519.18"
+        }
+      ],
+      "tax": "1574.03",
+      "total": "19063.24"
+    }
+  },
+  {
+    "file": "invoice-025.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00024",
+      "supplier": "MERLION TOOLS",
+      "po_number": "PO-2026-00024",
+      "lines": [
+        {
+          "item": "RELAY 24V",
+          "quantity": "12",
+          "unit_price": "175.78"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "47",
+          "unit_price": "897.91"
+        },
+        {
+          "item": "RELAY 12V",
+          "quantity": "27",
+          "unit_price": "542.83"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "8",
+          "unit_price": "851.53"
+        },
+        {
+          "item": "hex bolt m8 x 40",
+          "quantity": "26",
+          "unit_price": "797.5"
+        }
+      ],
+      "tax": "7786.33",
+      "total": "94301.11"
+    }
+  },
+  {
+    "file": "invoice-026.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00025",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "PO-2026-00025",
+      "lines": [
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "30",
+          "unit_price": "846.52"
+        },
+        {
+          "item": "Air filter AF-200",
+          "quantity": "53",
+          "unit_price": "207.81"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "21",
+          "unit_price": "34.57"
+        },
+        {
+          "item": "Air filter AF 220",
+          "quantity": "7",
+          "unit_price": "860.54"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "24",
+          "unit_price": "671.26"
+        }
+      ],
+      "tax": "5334.26",
+      "total": "64603.78"
+    }
+  },
+  {
+    "file": "invoice-027.pdf",
+    "scanned": false,
+    "mistake": "wrong item",
+    "document": {
+      "number": "INV-00026",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "PO-2026-00026",
+      "lines": [
+        {
+          "item": "Air filter AF-220",
+          "quantity": "7",
+          "unit_price": "415.66"
+        }
+      ],
+      "tax": "261.87",
+      "total": "3171.49"
+    }
+  },
+  {
+    "file": "invoice-028.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00027",
+      "supplier": "Lion City Supplies Pte Ltd",
+      "po_number": "PO 2026 00027",
+      "lines": [
+        {
+          "item": "A4 paper, box",
+          "quantity": "4",
+          "unit_price": "186.05"
+        },
+        {
+          "item": "relay 24v",
+          "quantity": "5",
+          "unit_price": "252.76"
+        }
+      ],
+      "tax": "180.72",
+      "total": "2188.72"
+    }
+  },
+  {
+    "file": "invoice-029.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00028",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "PO-2026-00028",
+      "lines": [
+        {
+          "item": "AIR FILTER AF-200",
+          "quantity": "13",
+          "unit_price": "844.09"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "10",
+          "unit_price": "311.86"
+        }
+      ],
+      "tax": "1268.26",
+      "total": "15360.03"
+    }
+  },
+  {
+    "file": "invoice-030.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00029",
+      "supplier": "Merlion Tools",
+      "po_number": "PO-2026-00029",
+      "lines": [
+        {
+          "item": "LED panel 60/60",
+          "quantity": "24",
+          "unit_price": "370.97"
+        },
+        {
+          "item": "SAFETY GLOVES (XL)",
+          "quantity": "3",
+          "unit_price": "129.49"
+        },
+        {
+          "item": "air filter af-220",
+          "quantity": "14",
+          "unit_price": "598.44"
+        },
+        {
+          "item": "cable 15mm",
+          "quantity": "12",
+          "unit_price": "308.27"
+        }
+      ],
+      "tax": "1923.22",
+      "total": "23292.37"
+    }
+  },
+  {
+    "file": "invoice-031.pdf",
+    "scanned": false,
+    "mistake": "quantity",
+    "document": {
+      "number": "INV-00030",
+      "supplier": "MERLION TOOLS",
+      "po_number": "PO 2026 00030",
+      "lines": [
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "3",
+          "unit_price": "679.25"
+        },
+        {
+          "item": "LED panel 60/60",
+          "quantity": "14",
+          "unit_price": "776.2"
+        },
+        {
+          "item": "Air filter AF 200",
+          "quantity": "23",
+          "unit_price": "71.16"
+        },
+        {
+          "item": "Cable 1.5mm",
+          "quantity": "13",
+          "unit_price": "441.34"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "10",
+          "unit_price": "424.82"
+        }
+      ],
+      "tax": "2207.42",
+      "total": "26734.27"
+    }
+  },
+  {
+    "file": "invoice-032.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00031",
+      "supplier": "Lion City Supplies Pte Ltd",
+      "po_number": "PO 2026 00031",
+      "lines": [
+        {
+          "item": "LED PANEL 60/60",
+          "quantity": "10",
+          "unit_price": "423.54"
+        },
+        {
+          "item": "Safety gloves (XL)",
+          "quantity": "6",
+          "unit_price": "584.84"
+        },
+        {
+          "item": "Cable 15mm",
+          "quantity": "5",
+          "unit_price": "74.95"
+        },
+        {
+          "item": "relay 24v",
+          "quantity": "34",
+          "unit_price": "208.35"
+        }
+      ],
+      "tax": "1368.28",
+      "total": "16571.37"
+    }
+  },
+  {
+    "file": "invoice-033.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00032",
+      "supplier": "Jurong Parts Co.",
+      "po_number": "PO-2026-00032",
+      "lines": [
+        {
+          "item": "Relay 24V",
+          "quantity": "6",
+          "unit_price": "412.99"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "18",
+          "unit_price": "545.93"
+        },
+        {
+          "item": "RELAY 12V",
+          "quantity": "14",
+          "unit_price": "846.72"
+        },
+        {
+          "item": "Toner cartridge, black",
+          "quantity": "5",
+          "unit_price": "533.06"
+        }
+      ],
+      "tax": "2414.17",
+      "total": "29238.23"
+    }
+  },
+  {
+    "file": "invoice-034.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00033",
+      "supplier": "East-West Electric",
+      "po_number": "PO-2026-00033",
+      "lines": [
+        {
+          "item": "relay 12v",
+          "quantity": "37",
+          "unit_price": "366.19"
+        },
+        {
+          "item": "Relay 24V",
+          "quantity": "33",
+          "unit_price": "164.33"
+        }
+      ],
+      "tax": "1707.47",
+      "total": "20679.39"
+    }
+  },
+  {
+    "file": "invoice-035.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00034",
+      "supplier": "East West Electric",
+      "po_number": "PO-2026-00034",
+      "lines": [
+        {
+          "item": "a4 paper, box",
+          "quantity": "53",
+          "unit_price": "878.9"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "26",
+          "unit_price": "486.66"
+        },
+        {
+          "item": "led panel 60/60",
+          "quantity": "24",
+          "unit_price": "462.39"
+        },
+        {
+          "item": "air filter af-220",
+          "quantity": "8",
+          "unit_price": "322.14"
+        }
+      ],
+      "tax": "6561.84",
+      "total": "79471.18"
+    }
+  },
+  {
+    "file": "invoice-036.pdf",
+    "scanned": true,
+    "mistake": "quantity",
+    "document": {
+      "number": "INV-00035",
+      "supplier": "East-West Electric",
+      "po_number": "PO-2026-00035",
+      "lines": [
+        {
+          "item": "Hex bolt M10 x 40",
+          "quantity": "11",
+          "unit_price": "259.81"
+        },
+        {
+          "item": "cable 15mm",
+          "quantity": "13",
+          "unit_price": "469.2"
+        },
+        {
+          "item": "Toner cartridge blue",
+          "quantity": "20",
+          "unit_price": "801.54"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "24",
+          "unit_price": "839.17"
+        },
+        {
+          "item": "Air filter AF-220",
+          "quantity": "5",
+          "unit_price": "726.68"
+        }
+      ],
+      "tax": "4388.56",
+      "total": "53150.35"
+    }
+  },
+  {
+    "file": "invoice-037.pdf",
+    "scanned": false,
+    "mistake": null,
+    "document": {
+      "number": "INV-00036",
+      "supplier": "Tan & Sons Trading",
+      "po_number": "PO-2026-00036",
+      "lines": [
+        {
+          "item": "AIR FILTER AF-200",
+          "quantity": "22",
+          "unit_price": "568.4"
+        },
+        {
+          "item": "A4 PAPER, BOX",
+          "quantity": "12",
+          "unit_price": "54.36"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "19",
+          "unit_price": "620.92"
+        }
+      ],
+      "tax": "2245.91",
+      "total": "27200.51"
+    }
+  },
+  {
+    "file": "invoice-038.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00037",
+      "supplier": "East-West Electric",
+      "po_number": "PO 2026 00037",
+      "lines": [
+        {
+          "item": "cable 15mm",
+          "quantity": "3",
+          "unit_price": "547.09"
+        },
+        {
+          "item": "a4 paper, box",
+          "quantity": "4",
+          "unit_price": "345.98"
+        },
+        {
+          "item": "hex bolt m8 x 40",
+          "quantity": "13",
+          "unit_price": "108.45"
+        }
+      ],
+      "tax": "399.15",
+      "total": "4834.19"
+    }
+  },
+  {
+    "file": "invoice-039.pdf",
+    "scanned": false,
+    "mistake": "supplier",
+    "document": {
+      "number": "INV-00038",
+      "supplier": "East-West Electric",
+      "po_number": "PO 2026 00038",
+      "lines": [
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "20",
+          "unit_price": "855.35"
+        },
+        {
+          "item": "relay 12v",
+          "quantity": "10",
+          "unit_price": "211.51"
+        },
+        {
+          "item": "cable 1.5mm",
+          "quantity": "7",
+          "unit_price": "162.81"
+        },
+        {
+          "item": "cable 15mm",
+          "quantity": "1",
+          "unit_price": "603.69"
+        },
+        {
+          "item": "Hex bolt M8 x 40",
+          "quantity": "18",
+          "unit_price": "625.7"
+        }
+      ],
+      "tax": "2900.53",
+      "total": "35128.59"
+    }
+  },
+  {
+    "file": "invoice-040.pdf",
+    "scanned": true,
+    "mistake": null,
+    "document": {
+      "number": "INV-00039",
+      "supplier": "Lion City Supplies Pte. Ltd.",
+      "po_number": "po-2026-00039",
+      "lines": [
+        {
+          "item": "LED PANEL 60/60",
+          "quantity": "20",
+          "unit_price": "471.74"
+        },
+        {
+          "item": "relay 24v",
+          "quantity": "4",
+          "unit_price": "589.72"
+        },
+        {
+          "item": "Safety gloves (L)",
+          "quantity": "3",
+          "unit_price": "749.48"
+        }
+      ],
+      "tax": "1263.79",
+      "total": "15305.91"
+    }
+  }
+]
