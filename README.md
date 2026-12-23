@@ -2,7 +2,7 @@
 
 Checks supplier invoices against purchase orders. You give it the PDFs, it reads them, and each invoice comes back as approved or needs review, with the reason.
 
-I built it because matching invoices by hand is slow and it is easy to miss a wrong price or an invoice sent twice.
+Matching invoices by hand is slow, and it is easy to miss a wrong price or an invoice sent twice.
 
 Everything runs on your own computer. The PDFs are read by Qwen3-VL 8B through Ollama, so nothing is uploaded and there is no API key.
 
@@ -54,7 +54,7 @@ I tested it on 40 invoices and 39 orders in three layouts I had not used while b
 
 The other 7 correct invoices went to review because a digit or letter was misread on a bad scan. It takes about 8 seconds per document.
 
-When the numbers on a page do not add up, it reads the page again at a higher resolution. That approved 20 correct invoices instead of 18, compared with a plain prompt and one reading.
+When the numbers on a page do not add up, it reads the page again at a higher resolution. With that and a clearer prompt, it approved 20 correct invoices instead of 18.
 
 To run the test yourself:
 
